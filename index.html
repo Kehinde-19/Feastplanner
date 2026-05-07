@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Meal + Groceries List</title>
+    <style>
+        *{
+            padding-left: 5px;
+            padding-right: 5px;
+        }
+        .body{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .header{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .h3{
+            color: black;
+        }
+        .navlinks{
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+        }
+        .btn1{
+            background-color: rgb(2, 63, 2);
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 7px;
+        }
+        .btn2{
+            background-color: white;
+            color: rgb(2, 63, 2);
+            border-color: rgb(2, 63, 2);
+            border-width: 1px;
+            padding: 10px;
+            border-radius: 7px;
+        }
+        .reason{
+            width: 150px;
+            height: 220px;
+            background-color: rgb(232, 236, 240);
+            border-radius: 10px;
+            padding: 2px;
+            text-align: center;
+
+        }
+        .preason{
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+        }
+        .h{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .img{
+            width: 300px;
+            height: 300px;
+        }
+        .why{
+            margin-top: 30px;
+        }
+        .join{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 30px;
+        }
+        @media(max-width: 768px){
+            .header{
+                display: flex;
+                flex-direction: column;
+                flex-wrap: wrap;
+            }
+            .navlinks{
+                background-color: rgb(190, 189, 189);
+                padding: 25px;
+                text-align: center;
+                border-radius: 10px;
+                display: flex;
+                flex-direction: column;
+                flex-wrap: wrap;
+            }
+            .h{
+                display: flex;
+                flex-direction: column;
+            }
+            .btn{
+                align-items: center;
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+            }
+            .btn1{
+                width: 250px;
+            }
+            .btn2{
+                width: 250px;
+            }
+            .hh{
+                text-align: center;
+            }
+            .why{
+                text-align: center;
+            }
+            .preason{
+                display: flex;
+                flex-direction: column;
+                box-sizing: border-box;
+                gap: 20px;
+                align-items: center;
+            }
+            .reason{
+                width: 300px;
+                background-color: rgba(0, 0, 0, 0.226);
+            }
+            .p{
+                color: white;
+            }
+            .join{
+                display: flex;
+                flex-direction: column;
+                text-align: center;
+                padding-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+<body class="body">
+    <header class="header">
+        <h3 class="h3">FeastPlaner</h3>
+        <div class="navlinks">
+            <a href="#" style="text-decoration: none; color: rgb(2, 63, 2)">Home</a>
+            <a href="planner.html" style="text-decoration: none; color: rgb(2, 63, 2)">Planner</a>
+            <a href="#" style="text-decoration: none; color: rgb(2, 63, 2)">Grocery</a>
+            <a href="#" style="text-decoration: none; color: rgb(2, 63, 2)">Recipes</a>
+            <a href="#" style="text-decoration: none; color: rgb(2, 63, 2);">Nutrition</a>
+        </div>
+        <a href="onboarding.html"><h4 style="color: rgb(2, 63, 2)">Profile</h4></a>
+    </header>
+    <div>
+        <div class="h">
+            <div class="hh">
+                <h1>Plan. Cook. Eat better. Every day</h1>
+                <p style="margin-top: 5px; line-height: 25px;">Your all-in-one meal planner and grocery companion for a healthier you.</p>
+            </div>
+            <div>
+                <img src="./roasted-chicken-dinner-platter-delicious-feast_632498-25445-removebg-preview.png" alt="This is an Image." class="img">
+            </div>
+        </div>
+        <div class="btn">
+            <button class="btn1">Get Started</button>
+            <button class="btn2">Explore Recipes</button>
+        </div>
+    </div>
+    <div class="why">
+        <h2>Why FeastPlaner?</h2>
+        <div class="preason">
+            <div class="reason">
+                <h5 style="color: rgb(2, 63, 2);">Smart Planning</h5>
+                <p style="line-height: 30px; color: rgb(58, 57, 57);" class="p">Personalized meal <br>plan to get your <br>goals and lifestyle.</p>
+            </div>
+            <div class="reason">
+                <h5 style="color: rgb(2, 63, 2);">Organised Grocery</h5>
+                <p style="line-height: 30px; color: rgb(58, 57, 57);" class="p">Auto-generated <br>grocery for you <br>that you will <br>benefit.</p>
+            </div>
+            <div class="reason">
+                <h5 style="color: rgb(2, 63, 2);">Healthy Choices</h5>
+                <p style="line-height: 30px; color: rgb(58, 57, 57);" class="p">Nutrition insights to <br>help you make <br>better decisions</p>
+            </div>
+            <div class="reason">
+                <h5 style="color: rgb(2, 63, 2);">Save Time & Money</h5>
+                <p style="line-height: 30px; color: rgb(58, 57, 57);" class="p">Plan ahead, reduce <br>weight and stick to <br>your budget.</p>
+            </div>
+        </div>
+    </div>
+    <div class="join">
+        <div>
+            <h4>Ready to start your healthy journey?</h4>
+            <p>Join thousands of users who are planning better and living better.</p>
+        </div>
+        <button class="btn1">Start Planning Now</button>
+    </div>
+</body>
+</html>
